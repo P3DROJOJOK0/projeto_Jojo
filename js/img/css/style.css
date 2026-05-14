@@ -1,0 +1,52 @@
+body {
+    margin: 100px;
+    padding: 100;
+    background-color: darkslategray;
+    overflow-x: hidden;
+    /*Ocultar scroll horizontal*/
+    font-family: 'tahoma', sans-serif;
+}
+
+.imagem1 {
+    width: 100px;
+    height: 100px;
+}
+
+body {}
+
+.imagem2 {
+    width: 100px;
+    height: 100px;
+}
+
+.logo-animado {
+    width: 50px;
+    display: block;
+    margin: 10px auto;
+    position: relative;
+    animation: passeio-react 6s lihear infinite;
+}
+
+@keyframes passeio-react {
+    0% {
+        left: 0;
+        transform: rotate(0deg);
+    }
+
+    25% {
+        left: 40%;
+        transform: rotate(180deg);
+    }
+    50% {
+        left: 0%;
+        transform: rotate(360deg);
+    }
+    75% {
+        left: 40%;
+        transform: rotate(180deg);
+    }
+    100% {
+        left: 40%;
+        transform: rotate(0deg);
+    }
+}
